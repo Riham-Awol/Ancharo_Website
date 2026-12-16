@@ -55,6 +55,8 @@ I18N.add(
     "our goal": "ግባችን",
     "donors": "ለጋሾች",
     "of the goal reached · updated": "ከግቡ ተሳክቷል · የዘመነው",
+    "of the goal reached": "ከግቡ ተሳክቷል",
+    "updated": "የዘመነው",
     "⏳ Last day!": "⏳ የመጨረሻ ቀን!",
     "Every contribution, big or small, goes straight into the city.": "ትልቅም ትንሽም ቢሆን እያንዳንዱ መዋጮ በቀጥታ ለከተማዋ ይውላል።",
     "Give to Ancharo": "ለአንቻሮ ይለግሱ",

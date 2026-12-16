@@ -460,7 +460,7 @@
     async function certificate(d) {
       const name = (d.show_name && d.display_name) || profile.full_name || "Our friend";
       const am = live.isAm();
-      const SERIF = am ? '"Noto Serif Ethiopic", "Fraunces", Georgia, serif' : '"Fraunces", Georgia, serif';
+      const SERIF = am ? '"Noto Serif Ethiopic", "Gelasio", Georgia, serif' : '"Gelasio", Georgia, serif';
       const SANS = am ? '"Noto Sans Ethiopic", "Inter", sans-serif' : '"Inter", sans-serif';
       try { await document.fonts.load(`700 64px ${SERIF}`, "Aሀ"); await document.fonts.load(`500 30px ${SANS}`, "Aሀ"); } catch {}
       const W = 1600, H = 1130;
