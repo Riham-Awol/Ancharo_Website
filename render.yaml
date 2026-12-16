@@ -1,0 +1,54 @@
+# Render Blueprint: hosts the site as a free static site.
+# In Render: New → Blueprint → pick this repository → Apply.
+services:
+  - type: web
+    name: ancharo
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /admin*
+        name: X-Robots-Tag
+        value: "noindex, nofollow"
+      - path: /account*
+        name: X-Robots-Tag
+        value: noindex
+      - path: /verify*
+        name: X-Robots-Tag
+        value: noindex
+    # Clean links: /donate shows donate.html (like on Vercel)
+    routes:
+      - type: rewrite
+        source: /about
+        destination: /about.html
+      - type: rewrite
+        source: /account
+        destination: /account.html
+      - type: rewrite
+        source: /admin
+        destination: /admin.html
+      - type: rewrite
+        source: /community
+        destination: /community.html
+      - type: rewrite
+        source: /donate
+        destination: /donate.html
+      - type: rewrite
+        source: /gallery
+        destination: /gallery.html
+      - type: rewrite
+        source: /news
+        destination: /news.html
+      - type: rewrite
+        source: /verify
+        destination: /verify.html

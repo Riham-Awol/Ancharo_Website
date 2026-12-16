@@ -152,3 +152,13 @@ QR codes are generated with [qrcode-generator](https://github.com/kazuhikoarase/
 **Riham Awol**: Full-Stack Developer
 
 [![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
+
+## Hosting on Render
+
+The site can also run on [Render](https://render.com) as a free static site. `render.yaml` holds the settings
+(the same security headers and clean links as `vercel.json`).
+
+1. In Render, choose **New → Blueprint** and pick this GitHub repository.
+2. Click **Apply**. Render publishes the site at `https://ancharo.onrender.com` (or a similar name) and redeploys on every push.
+3. If you use Supabase, add the new address in Supabase under **Authentication → URL Configuration**.
+4. If Render becomes the main address, replace `https://ancharo.vercel.app` in each page's `<head>` (link previews) with the new one.
